@@ -9,7 +9,7 @@
   </samp>
 </p>
 
-Hi, I'm Cláudio! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"/>
+Hi, I'm Cláudio Victor! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"/>
 
 I'm a **software developer** working across **Full Stack, Backend, and Mobile Development**. I work with technologies such as **Go, PHP, Java, Dart, and React Native**.
 
