@@ -17,6 +17,4 @@ I have a particular interest in **Backend Development and Go**, where I enjoy bu
 
 I'm the creator of **[LatteGo](https://lattego.vercel.app/)**, a Go web framework focused on simplicity, organization, and developer productivity. I also enjoy building open-source projects and turning ideas into practical software.
 
-I'm currently focused on improving my engineering skills, exploring new technologies, and creating software that solves real-world problems.
-
 When I'm not coding, I'm probably learning something new, exploring an idea, or working on a side project.
