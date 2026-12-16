@@ -5,16 +5,18 @@
     <a href="https://www.linkedin.com/in/claudiovictor/">linkedin</a> .
     <a href="https://x.com/VictorCla20025">x</a> .
     <a href="https://www.instagram.com/claudio_victor.dev">instagram</a> .
-    <a href="http://kitego.vercel.app/">kite</a>
+    <a href="https://lattego.vercel.app/">lattego</a>
   </samp>
 </p>
 
-Hi, I'm Cláudio!  <img src="https://camo.githubusercontent.com/33fa1ecbfc674cb894fee42114ce8034fc32529090afc1ef7ef03b2d45c87271/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f6876524a434c467a6361737252346961377a2f67697068792e676966" width="25px"/>
+Hi, I'm Cláudio! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"/>
 
-I'm a **software developer**, focused on building products, tools, and systems that solve real-world problems.
+I'm a **software developer** working across **Full Stack, Backend, and Mobile Development**. I work with technologies such as **Go, PHP, Java, Dart, and React Native**.
 
-I'm the creator of **[Kite](https://github.com/claudiovictors/kite)**, a web framework for **[Go](https://go.dev/)** designed to make application development simpler, more organized, and productive. I also enjoy building my own tools and experimenting with new ideas in software.
+I have a particular interest in **Backend Development and Go**, where I enjoy building reliable systems, designing APIs, developing tools, and exploring software architecture.
 
-I'm currently focused on growing as a developer, building open-source projects, and turning ideas into real products.
+I'm the creator of **[LatteGo](https://lattego.vercel.app/)**, a Go web framework focused on simplicity, organization, and developer productivity. I also enjoy building open-source projects and turning ideas into practical software.
 
-When I'm not coding, I'm probably learning something new, exploring an idea, or working on a project.
+I'm currently focused on improving my engineering skills, exploring new technologies, and creating software that solves real-world problems.
+
+When I'm not coding, I'm probably learning something new, exploring an idea, or working on a side project.
