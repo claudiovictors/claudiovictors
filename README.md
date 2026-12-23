@@ -11,7 +11,7 @@
 
 Hi, I'm Cláudio Victor! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"/>
 
-I'm a **software developer** working across **Full Stack, Backend, and Mobile Development**. I work with technologies such as **Go, PHP, Java, Dart, and React Native**.
+I'm a **software developer** working across **Full Stack, Backend, Gamers and Mobile Development**. I work with technologies such as **Go, PHP, Java, Dart, and React Native**.
 
 I have a particular interest in **Backend Development and Go**, where I enjoy building reliable systems, designing APIs, developing tools, and exploring software architecture.
 
